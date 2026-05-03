@@ -72,7 +72,7 @@ export function Reviews() {
     <section
       id="reviews"
       className="py-20 md:py-32 scroll-mt-20 overflow-hidden relative"
-      style={{ background: "linear-gradient(135deg, #1a1a1a 0%, #2a1800 100%)" }}
+      style={{ background: "linear-gradient(135deg, #ffffff 0%, #FAF9F6 100%)" }}
     >
       {/* Decorative gold glow */}
       <div
@@ -109,7 +109,7 @@ export function Reviews() {
           <h2 className="font-headline text-3xl md:text-5xl text-[#111111] font-bold mb-5">
             What Our Customers Say
           </h2>
-          <p className="text-white/55 text-base md:text-lg font-light italic">
+          <p className="text-[#666666] text-base md:text-lg font-light italic">
             Rated 4.9 out of 5 stars by 400+ customers on Google.{" "}
             <br className="hidden md:block" />
             Here's what they love about us:
@@ -141,7 +141,7 @@ export function Reviews() {
                 ))}
               </div>
 
-              <p className="font-headline text-xl md:text-3xl lg:text-4xl italic leading-relaxed mb-10 font-light text-white/90">
+              <p className="font-headline text-xl md:text-3xl lg:text-4xl italic leading-relaxed mb-10 font-light text-[#333333]">
                 "{current.quote}"
               </p>
 
@@ -190,7 +190,7 @@ export function Reviews() {
                 className="h-2 rounded-full transition-all duration-300"
                 style={{
                   width: idx === currentIndex ? "2rem" : "0.625rem",
-                  background: idx === currentIndex ? "#D4AF37" : "rgba(255,255,255,0.25)"
+                  background: idx === currentIndex ? "#D4AF37" : "rgba(17,17,17,0.15)"
                 }}
                 aria-label={`Go to slide ${idx + 1}`}
               />

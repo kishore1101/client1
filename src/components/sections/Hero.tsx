@@ -24,8 +24,6 @@ export function Hero() {
           transition={{ duration: 18, ease: "linear", repeat: Infinity, repeatType: "mirror" }}
           className="w-full h-full hero-gradient"
         />
-        <div className="absolute inset-0 bg-white/40" />
-        <div className="absolute inset-0 bg-gradient-to-r from-white/70 via-white/30 to-white/10" />
       </div>
 
       {/* Content */}
