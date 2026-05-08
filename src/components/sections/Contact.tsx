@@ -18,7 +18,7 @@ export function Contact() {
     {
       icon: MapPin,
       label: "Our Location",
-      content: "No. 2/8, 2nd Lane, Near Apollo Hospital,\nMint Street, Sowcarpet, Chennai – 600001",
+      content: "No. 2/8, Mint Street, 2nd Lane, Sowcarpet, Chennai – 600079",
     },
     {
       icon: Clock,

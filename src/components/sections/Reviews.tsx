@@ -110,7 +110,7 @@ export function Reviews() {
             What Our Customers Say
           </h2>
           <p className="text-[#666666] text-base md:text-lg font-light italic">
-            Rated 4.9 out of 5 stars by 400+ customers on Google.{" "}
+            Rated 4.9 out of 5 stars by 427+ customers on Google.{" "}
             <br className="hidden md:block" />
             Here's what they love about us:
           </p>

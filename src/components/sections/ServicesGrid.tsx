@@ -50,10 +50,10 @@ export function ServicesGrid() {
           <span className="section-label">Our Offerings</span>
           <div className="section-divider" />
           <h2 className="font-headline text-3xl md:text-5xl text-[#111111] font-bold">
-            Our Catering Services in Chennai
+            Best Pure Veg Catering Services in Chennai
           </h2>
-          <p className="mt-4 text-[#666666] text-base md:text-lg font-light max-w-2xl mx-auto leading-relaxed">
-            From intimate gatherings to grand celebrations — we cater with precision, passion, and pride.
+          <p className="mt-4 text-[#666666] text-base md:text-lg font-light max-w-3xl mx-auto leading-relaxed">
+            Sri Ayyappa Catering Service specializes in premium, 100% pure vegetarian catering for weddings, corporate events, and family celebrations across Chennai. From traditional South Indian feasts to modern multi-cuisine spreads, we deliver quality, taste, and flawless hospitality.
           </p>
         </motion.div>
 

@@ -50,8 +50,7 @@ export function Hero() {
             className="font-headline font-bold leading-[1.1] tracking-tight mb-6"
             style={{ fontSize: "clamp(2.4rem, 7vw, 5.5rem)", textShadow: "0 4px 20px rgba(0,0,0,0.5)" }}
           >
-            Chennai's Most Trusted{" "}
-            <span style={{ color: "#D4AF37" }}>Catering Service.</span>
+            Chennai's Best <span style={{ color: "#D4AF37" }}>Pure Veg Catering Service.</span>
           </motion.h1>
 
           <motion.p
@@ -77,7 +76,7 @@ export function Hero() {
               ))}
             </div>
             <span className="text-[#666666] text-sm font-medium">
-              4.9 / 5 — 400+ Google Reviews
+              4.9 / 5 — 427+ Google Reviews
             </span>
           </motion.div>
 

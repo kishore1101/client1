@@ -4,28 +4,28 @@ import { Plus, Minus } from "lucide-react";
 
 const faqs = [
   {
-    q: "1. What types of events does Sri Ayyappa Catering Service cater to?",
-    a: "Sri Ayyappa Catering Service offers catering for a wide range of events including weddings, birthday parties, corporate functions, kitty parties, engagements, religious ceremonies, and private family gatherings. No matter the size or style of your event, our team customises the menu and service to meet your exact needs.",
+    q: "What types of events does Sri Ayyappa Catering Service cater to in Chennai?",
+    a: "Sri Ayyappa Catering Service provides comprehensive catering solutions for all types of special occasions across Chennai. We specialize in wedding catering, birthday parties, corporate event catering, kitty parties, engagements, religious ceremonies, and private family gatherings. Our professional team customizes every menu and service level to align perfectly with your event theme and guest count.",
   },
   {
-    q: "2. Are your catering services available throughout Chennai?",
-    a: "Yes! We serve clients across all neighbourhoods in Chennai including Sowcarpet, George Town, Mint Street, Park Town, T. Nagar, Anna Nagar, Velachery, Chromepet, and beyond. We are available 24/7 and happy to travel to your venue.",
+    q: "Are your pure vegetarian catering services available in all areas of Chennai?",
+    a: "Yes, our expert catering services are available throughout all neighborhoods in Chennai. We frequently serve clients in Sowcarpet, George Town, Mint Street, Park Town, T. Nagar, Anna Nagar, Velachery, Chromepet, and OMR. We are available 24/7 and are equipped to provide seamless catering at any venue of your choice.",
   },
   {
-    q: "3. Can you accommodate special dietary needs or preferences?",
-    a: "Absolutely. We offer 100% pure vegetarian menus. Our chefs can customise the menu to suit specific dietary requirements, cultural preferences, or regional tastes including Jain, diabetic-friendly, and allergen-aware options.",
+    q: "Can you accommodate specific dietary requirements like Jain or Diabetic-friendly food?",
+    a: "Absolutely. As a premier 100% pure vegetarian catering service, we take pride in our ability to customize menus for specific dietary needs. Our expert chefs are experienced in preparing Jain meals (without onion and garlic), diabetic-friendly dishes with low sugar and salt, and allergen-aware options to ensure every guest enjoys a safe and delicious meal.",
   },
   {
-    q: "4. How far in advance should I book your catering services?",
-    a: "We recommend booking at least 2–4 weeks before your event to ensure availability and sufficient time for menu planning. For large weddings or peak season events, booking 1–3 months in advance is ideal. However, we also accept last-minute bookings subject to availability.",
+    q: "How far in advance should I book my wedding or event catering?",
+    a: "To ensure the highest quality of planning and ingredient sourcing, we recommend booking Sri Ayyappa Catering Service at least 2–4 weeks in advance for most events. For large-scale weddings or peak season dates, booking 1–3 months ahead is ideal. However, we understand that needs can arise suddenly, so we do accept last-minute bookings based on our current availability.",
   },
   {
-    q: "5. What is the minimum guest count for your catering service?",
-    a: "We cater to events of all sizes. While our packages are designed for a minimum of 50 guests, we are happy to discuss arrangements for smaller gatherings. Our capacity extends to 1,000+ guests with seamless service and management.",
+    q: "What is the typical guest capacity for your catering services?",
+    a: "We are equipped to handle events of any scale. While our standard packages are optimized for 50 or more guests, we regularly manage grand celebrations with over 1,000+ attendees. Our service team is trained to maintain high standards of efficiency and quality regardless of the guest count.",
   },
   {
-    q: "6. Do you provide catering equipment and setup?",
-    a: "Yes. We handle complete setup including food counters, serving stations, utensils, and cleanup after the event. Our professional team arrives well in advance to ensure everything is arranged perfectly before your guests arrive.",
+    q: "Do you provide full setup, serving equipment, and cleanup services?",
+    a: "Yes, we offer a completely stress-free catering experience. Our service includes the full setup of food counters and interactive live stations, all necessary serving equipment, utensils, and a professional serving staff. We also handle the entire cleanup process after the event, leaving your venue in pristine condition.",
   },
 ];
 

@@ -20,7 +20,6 @@ export function Home() {
       <ServicesGrid />
       <VideoSection />
       <AlternatingInfo />
-      <Highlights />
       <Reviews />
       <Features />
       <BlogSection />
@@ -34,7 +33,6 @@ export function Heritage() {
   return (
     <div className="flex flex-col pt-20">
       <About />
-      <Highlights />
     </div>
   );
 }
@@ -58,7 +56,6 @@ export function Menus() {
         </div>
       </div>
       <MenuCatalog />
-      <Highlights />
     </div>
   );
 }

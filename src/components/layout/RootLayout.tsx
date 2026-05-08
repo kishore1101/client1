@@ -57,7 +57,7 @@ export function RootLayout() {
             <img
               src="/brand.png"
               alt="Sri Ayyappa Catering Logo"
-              className="h-12 w-12 md:h-14 md:w-14 object-contain rounded-full shadow-sm shrink-0 border-2 border-[#D4AF37]/20 p-0.5"
+              className="h-12 w-12 md:h-14 md:w-14 object-contain rounded-full shadow-md shrink-0 border-2 border-[#D4AF37]/20 p-0.5 bg-white scale-125 transition-transform"
             />
             <div className="flex flex-col min-w-0">
               <span
@@ -100,13 +100,6 @@ export function RootLayout() {
 
           {/* Enquire Button */}
           <div className="hidden md:flex items-center gap-4">
-            <a
-              href="tel:+919566010302"
-              className="flex items-center gap-2 text-sm font-semibold text-[#111111] hover:text-[#D4AF37] transition-colors"
-            >
-              <Phone size={16} className="text-[#D4AF37]" />
-              <span>+91 95660 10302</span>
-            </a>
             <Link
               to="/contact"
               className="btn-gold text-sm"
@@ -161,12 +154,6 @@ export function RootLayout() {
               >
                 Enquire Now
               </Link>
-              <div className="flex gap-4 justify-center mt-4">
-                <a href="tel:+919566010302" className="flex items-center gap-2 text-sm text-[#666666]">
-                  <Phone size={16} className="text-[#D4AF37]" />
-                  +91 95660 10302
-                </a>
-              </div>
             </nav>
           </motion.div>
         )}
@@ -249,7 +236,7 @@ export function RootLayout() {
                 <img
                   src="/brand.png"
                   alt="Sri Ayyappa Catering"
-                  className="h-14 w-14 object-contain rounded-full bg-white/10 p-1"
+                  className="h-14 w-14 object-contain rounded-full bg-white shadow-sm p-1 scale-125 transition-transform"
                 />
                 <div>
                   <div className="font-headline font-bold text-lg text-[#111111] leading-tight">
@@ -258,7 +245,7 @@ export function RootLayout() {
                 </div>
               </div>
               <p className="text-[#666666] text-[13px] leading-relaxed mb-5 font-light italic">
-                Bringing authentic South Indian flavors to your celebrations since 2011.
+                "Tasty, Healthy, Quality and Perfect service" — Bringing authentic South Indian flavors to your celebrations since 2011.
               </p>
               <div className="flex gap-3">
                 <a
@@ -288,7 +275,7 @@ export function RootLayout() {
               <ul className="space-y-4 text-[#666666] text-[13px] font-light">
                 <li className="flex items-start gap-3">
                   <MapPin size={14} className="text-[#D4AF37] mt-0.5 shrink-0" />
-                  <span>Sowcarpet, Chennai – 600001</span>
+                  <span>No. 2/8, Mint Street, 2nd Lane, Sowcarpet, Chennai – 600079</span>
                 </li>
                 <li className="flex items-start gap-3">
                   <Clock size={14} className="text-[#D4AF37] mt-0.5 shrink-0" />
@@ -355,7 +342,7 @@ export function RootLayout() {
             </h4>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-[#666666] text-[11px] leading-relaxed font-light">
               <p>
-                Looking for the best catering service in Chennai? Sri Ayyappa Catering Service, located in Sowcarpet near Mint Street, has been Chennai's go-to catering company for weddings, birthdays, corporate events, and all special occasions since 2011. With over 400 five-star reviews on Google and a 4.9-star rating, we are one of the highest-rated caterers in Chennai.
+                Looking for the best catering service in Chennai? Sri Ayyappa Catering Service, located in Sowcarpet near Mint Street, has been Chennai's go-to catering company for weddings, birthdays, corporate events, and all special occasions since 2011. With over 427 five-star reviews on Google and a 4.9-star rating, we are one of the highest-rated caterers in Chennai.
               </p>
               <p>
                 We specialise in 100% pure vegetarian South Indian and North Indian cuisine, offering a wide range of dishes from signature items like heart-shaped idly, ilaneer payasam, paneer tikka, and veg biriyani. Whether you are planning a wedding for 1,000 guests or a cosy birthday party at home, Sri Ayyappa Catering Service delivers the same quality, warmth, and attention to detail. Available 24/7.

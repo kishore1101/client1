@@ -42,33 +42,33 @@ export function AlternatingInfo() {
       {panels.map((panel, idx) => (
         <motion.div
           key={panel.headline}
-          initial={{ opacity: 0 }}
-          whileInView={{ opacity: 1 }}
-          viewport={{ once: true, margin: "-80px" }}
-          transition={{ duration: 0.6 }}
-          className={`flex flex-col ${panel.imageLeft ? "lg:flex-row" : "lg:flex-row-reverse"}`}
-          style={{ minHeight: "520px" }}
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: "-100px" }}
+          transition={{ duration: 0.8, ease: "easeOut" }}
+          className={`flex flex-col lg:flex-row ${panel.imageLeft ? "" : "lg:flex-row-reverse"} items-center`}
         >
           {/* Image side */}
-          <div className="w-full lg:w-1/2 img-zoom overflow-hidden" style={{ minHeight: "380px" }}>
-            <img
-              src={panel.image}
-              alt={panel.imageAlt}
-              className="w-full h-full object-cover"
-              style={{ minHeight: "380px" }}
-            />
+          <div className="w-full lg:w-1/2 p-4 md:p-8 lg:p-12">
+            <div className="relative aspect-video lg:aspect-square rounded-2xl overflow-hidden shadow-2xl">
+              <img
+                src={panel.image}
+                alt={panel.imageAlt}
+                className="w-full h-full object-cover transition-transform duration-700 hover:scale-110"
+              />
+            </div>
           </div>
 
           {/* Text side (gold background) */}
           <div
-            className="w-full lg:w-1/2 flex items-center"
-            style={{ background: "linear-gradient(145deg, #D4AF37 0%, #a07020 100%)" }}
+            className="w-full lg:w-1/2 self-stretch flex items-center"
+            style={{ background: "linear-gradient(145deg, #D4AF37 0%, #B8860B 100%)" }}
           >
-            <div className="px-10 md:px-16 py-14 md:py-16 max-w-xl">
+            <div className="px-8 md:px-16 py-16 md:py-24 max-w-xl">
               {/* Tag */}
               <span
                 className="text-[10px] font-bold uppercase tracking-[0.25em] mb-4 block font-body"
-                style={{ color: "rgba(255,255,255,0.65)" }}
+                style={{ color: "rgba(255,255,255,0.85)" }}
               >
                 {panel.tag}
               </span>
@@ -79,16 +79,16 @@ export function AlternatingInfo() {
               </h2>
 
               {/* Body */}
-              <p className="text-[#666666] text-sm md:text-base font-light leading-relaxed mb-6">
+              <p className="text-[#111111]/80 text-sm md:text-base font-medium leading-relaxed mb-8">
                 {panel.body}
               </p>
 
               {/* Bullet points */}
               {panel.points.length > 0 && (
-                <ul className="space-y-3 mb-6">
+                <ul className="space-y-4 mb-8">
                   {panel.points.map((pt) => (
-                    <li key={pt} className="flex items-start gap-3 text-white/85 text-sm font-light">
-                      <CheckCircle2 size={17} className="text-white/70 mt-0.5 shrink-0" />
+                    <li key={pt} className="flex items-start gap-3 text-[#111111]/90 text-sm font-medium">
+                      <CheckCircle2 size={18} className="text-[#111111]/70 mt-0.5 shrink-0" />
                       {pt}
                     </li>
                   ))}
@@ -98,7 +98,7 @@ export function AlternatingInfo() {
               {/* CTA */}
               <a
                 href="tel:+919566010302"
-                className="inline-flex items-center gap-2 text-sm font-semibold text-[#111111] border-b-2 border-[#111111]/40 hover:border-white pb-0.5 transition-all duration-200"
+                className="inline-flex items-center gap-3 text-sm font-bold text-[#111111] bg-white/20 hover:bg-white/40 px-6 py-3 rounded-full transition-all duration-300 backdrop-blur-sm border border-white/30"
               >
                 Book Your Event →
               </a>
