@@ -64,7 +64,7 @@ export function AlternatingInfo() {
             className="w-full lg:w-1/2 self-stretch flex items-center"
             style={{ background: "linear-gradient(145deg, #D4AF37 0%, #B8860B 100%)" }}
           >
-            <div className="px-8 md:px-16 py-16 md:py-24 max-w-xl">
+            <div className="px-8 md:px-16 py-16 md:py-24 max-w-2xl">
               {/* Tag */}
               <span
                 className="text-[10px] font-bold uppercase tracking-[0.25em] mb-4 block font-body"

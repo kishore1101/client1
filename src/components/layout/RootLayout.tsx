@@ -51,25 +51,14 @@ export function RootLayout() {
             : "bg-white/95 border-b border-outline-variant/20"
         )}
       >
-        <div className="max-w-7xl mx-auto px-4 md:px-8 h-20 flex items-center justify-between">
+        <div className="max-w-7xl mx-auto px-4 md:px-8 h-28 sm:h-32 flex items-center justify-between">
           {/* Logo */}
-          <Link to="/" className="flex items-center gap-3 relative z-[60] min-w-0 pr-4">
+          <Link to="/" className="relative z-[60] min-w-0 pr-4 flex items-center">
             <img
-              src="/brand.png"
-              alt="Sri Ayyappa Catering Logo"
-              className="h-12 w-12 md:h-14 md:w-14 object-contain rounded-full shadow-md shrink-0 border-2 border-[#D4AF37]/20 p-0.5 bg-white scale-125 transition-transform"
+              src="/GALERY/sri.jpg"
+              alt="Sri Ayyappa Catering Service"
+              className="h-20 sm:h-24 w-auto object-contain transition-transform"
             />
-            <div className="flex flex-col min-w-0">
-              <span
-                className="font-headline font-bold leading-tight block truncate"
-                style={{ color: "#111111", fontSize: "clamp(0.85rem, 3vw, 1.25rem)" }}
-              >
-                Sri Ayyappa Catering
-              </span>
-              <span className="text-[10px] tracking-[0.15em] uppercase text-[#D4AF37] font-medium hidden sm:block">
-                Heritage Catering Service
-              </span>
-            </div>
           </Link>
 
           {/* Desktop Navigation */}
@@ -131,7 +120,7 @@ export function RootLayout() {
             animate={{ opacity: 1, x: 0 }}
             exit={{ opacity: 0, x: "100%" }}
             transition={{ type: "tween", duration: 0.3 }}
-            className="fixed inset-0 z-50 bg-white flex flex-col pt-24 px-6 pb-6 md:hidden"
+            className="fixed inset-0 z-50 bg-white flex flex-col pt-36 px-6 pb-6 md:hidden"
           >
             <nav className="flex flex-col gap-6 text-xl">
               {navLinks.map((link) => (
@@ -236,7 +225,7 @@ export function RootLayout() {
                 <img
                   src="/brand.png"
                   alt="Sri Ayyappa Catering"
-                  className="h-14 w-14 object-contain rounded-full bg-white shadow-sm p-1 scale-125 transition-transform"
+                   className="h-16 w-16 object-contain rounded-full bg-white shadow-sm p-1 transition-transform"
                 />
                 <div>
                   <div className="font-headline font-bold text-lg text-[#111111] leading-tight">
@@ -340,7 +329,7 @@ export function RootLayout() {
             <h4 className="font-headline text-[#D4AF37] text-base mb-4 font-semibold">
               Best Catering Service in Chennai – Sri Ayyappa Catering Service
             </h4>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-[#666666] text-[11px] leading-relaxed font-light">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 text-[#666666] text-[13px] md:text-[14px] leading-relaxed font-light">
               <p>
                 Looking for the best catering service in Chennai? Sri Ayyappa Catering Service, located in Sowcarpet near Mint Street, has been Chennai's go-to catering company for weddings, birthdays, corporate events, and all special occasions since 2011. With over 427 five-star reviews on Google and a 4.9-star rating, we are one of the highest-rated caterers in Chennai.
               </p>

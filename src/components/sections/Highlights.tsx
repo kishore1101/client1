@@ -21,7 +21,7 @@ const highlights = [
 export function Highlights() {
   return (
     <section id="highlights" className="py-20 md:py-32 bg-surface scroll-mt-20 overflow-hidden">
-      <div className="max-w-7xl mx-auto px-6 md:px-8">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-8">
 
         {/* Section header */}
         <motion.div
@@ -32,7 +32,7 @@ export function Highlights() {
         >
           <span className="section-label">Signature Tastes</span>
           <div className="section-divider" />
-          <h2 className="font-headline text-3xl md:text-5xl text-[#111111] font-bold">
+          <h2 className="font-headline text-2xl sm:text-3xl md:text-5xl text-[#111111] font-bold">
             Our Most Loved Dishes
           </h2>
           <p className="mt-4 text-[#666666] text-base md:text-lg font-light max-w-xl mx-auto leading-relaxed">
@@ -52,7 +52,7 @@ export function Highlights() {
               className="group text-center"
             >
               {/* Circle image with gold ring */}
-              <div className="relative mx-auto mb-8" style={{ width: "220px", height: "220px" }}>
+              <div className="relative mx-auto mb-6 sm:mb-8 w-[160px] h-[160px] sm:w-[220px] sm:h-[220px]">
                 {/* Outer decorative ring */}
                 <div
                   className="absolute inset-0 rounded-full transition-all duration-500 group-hover:scale-105"
@@ -87,7 +87,7 @@ export function Highlights() {
               >
                 {String(index + 1).padStart(2, "0")}
               </div>
-              <h4 className="font-headline text-2xl text-[#111111] mb-2 font-bold">
+              <h4 className="font-headline text-xl sm:text-2xl text-[#111111] mb-2 font-bold">
                 {item.title}
               </h4>
               <p className="text-[#666666] italic font-light leading-relaxed px-4 text-[0.95rem]">

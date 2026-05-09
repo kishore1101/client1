@@ -15,7 +15,7 @@ export function Hero() {
   };
 
   return (
-    <section className="relative min-h-[100svh] flex flex-col justify-center overflow-hidden py-0">
+    <section className="relative min-h-[100svh] flex flex-col justify-center overflow-hidden py-0 bg-white">
       {/* Background */}
       <div className="absolute inset-0 z-0 bg-white">
         <motion.div
@@ -27,7 +27,7 @@ export function Hero() {
       </div>
 
       {/* Content */}
-      <div className="relative z-10 max-w-7xl mx-auto px-4 md:px-8 w-full pt-28 pb-16 flex flex-col lg:flex-row items-center lg:items-stretch gap-10 lg:gap-16 min-h-[100svh]">
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 md:px-8 w-full pt-32 sm:pt-40 pb-8 sm:pb-16 flex flex-col lg:flex-row items-center lg:items-stretch gap-6 sm:gap-10 lg:gap-16 min-h-[100svh]">
 
         {/* LEFT – Text block */}
         <div className="flex-1 flex flex-col justify-center text-[#111111]">
@@ -47,8 +47,8 @@ export function Hero() {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.2 }}
-            className="font-headline font-bold leading-[1.1] tracking-tight mb-6"
-            style={{ fontSize: "clamp(2.4rem, 7vw, 5.5rem)", textShadow: "0 4px 20px rgba(0,0,0,0.5)" }}
+            className="font-headline font-bold leading-[1.1] tracking-tight mb-4 sm:mb-6"
+            style={{ fontSize: "clamp(1.8rem, 6vw, 5.5rem)", textShadow: "0 4px 20px rgba(0,0,0,0.5)" }}
           >
             Chennai's Best <span style={{ color: "#D4AF37" }}>Pure Veg Catering Service.</span>
           </motion.h1>
@@ -57,7 +57,7 @@ export function Hero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.3 }}
-            className="text-[#666666] text-base md:text-xl font-light leading-relaxed mb-8 max-w-xl italic"
+            className="text-[#666666] text-sm sm:text-base md:text-xl font-light leading-relaxed mb-6 sm:mb-8 max-w-xl italic"
           >
             Sri Ayyappa Catering Service – Serving Authentic Pure Vegetarian Food for
             Weddings, Birthdays &amp; All Special Occasions in Chennai Since 2011
@@ -68,14 +68,14 @@ export function Hero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.4 }}
-            className="flex items-center gap-3 mb-10"
+            className="flex items-center gap-2 sm:gap-3 mb-8 sm:mb-10"
           >
             <div className="flex items-center gap-1">
               {[...Array(5)].map((_, i) => (
                 <Star key={i} size={18} className="fill-[#D4AF37] text-[#D4AF37]" />
               ))}
             </div>
-            <span className="text-[#666666] text-sm font-medium">
+            <span className="text-[#666666] text-xs sm:text-sm font-medium">
               4.9 / 5 — 427+ Google Reviews
             </span>
           </motion.div>
@@ -101,7 +101,7 @@ export function Hero() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 1.2 }}
-            className="mt-16 hidden md:flex items-center gap-2 text-[#999999] text-xs font-body"
+            className="mt-10 sm:mt-16 hidden md:flex items-center gap-2 text-[#999999] text-xs font-body"
           >
             <ChevronDown size={16} className="animate-bounce" />
             <span>Scroll to explore</span>
@@ -113,12 +113,12 @@ export function Hero() {
           initial={{ opacity: 0, x: 40 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ delay: 0.4, type: "spring", stiffness: 80 }}
-          className="w-full lg:w-[420px] flex items-center justify-center lg:py-8"
+          className="w-full lg:w-[420px] flex items-center justify-center lg:py-8 px-0 sm:px-0"
         >
           <div className="w-full bg-white rounded-xl shadow-2xl overflow-hidden">
             {/* Card header */}
             <div className="px-7 pt-7 pb-5" style={{ background: "linear-gradient(135deg, #ffffff 0%, #FAF9F6 100%)" }}>
-              <h2 className="font-headline text-[#111111] text-2xl font-bold mb-1">Get Your Quote</h2>
+              <h2 className="font-headline text-[#111111] text-xl sm:text-2xl font-bold mb-1">Get Your Quote</h2>
               <p className="text-[#666666] text-sm font-light">Tell us about your event and we'll get back to you instantly.</p>
             </div>
 
@@ -138,7 +138,7 @@ export function Hero() {
                 </button>
               </div>
             ) : (
-              <form onSubmit={handleSubmit} className="p-7 space-y-4">
+              <form onSubmit={handleSubmit} className="p-5 sm:p-7 space-y-3 sm:space-y-4">
                 <div className="grid grid-cols-2 gap-4">
                   <div className="col-span-2">
                     <label className="text-xs font-semibold text-[#666666] uppercase tracking-wide mb-1.5 block font-body">

@@ -232,7 +232,7 @@ export function GallerySection() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.1 }}
-            className="font-headline text-3xl sm:text-4xl md:text-6xl font-bold mb-4"
+            className="font-headline text-2xl sm:text-3xl sm:text-4xl md:text-6xl font-bold mb-4"
             style={{ color: "#111111" }}
           >
             Food & Event Gallery
@@ -280,11 +280,11 @@ export function GallerySection() {
       </div>
 
       {/* Gallery Grid */}
-      <div className="max-w-7xl mx-auto px-4 md:px-8">
+      <div className="max-w-7xl mx-auto px-3 sm:px-4 md:px-8">
         <div
           className="grid gap-4 md:gap-5"
           style={{
-            gridTemplateColumns: "repeat(auto-fill, minmax(300px, 1fr))",
+            gridTemplateColumns: "repeat(auto-fill, minmax(min(260px, 100%), 1fr))",
           }}
         >
           {galleryImages.map((img, idx) => (

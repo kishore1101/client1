@@ -38,7 +38,7 @@ const services = [
 export function ServicesGrid() {
   return (
     <section id="services" className="py-20 md:py-32 bg-surface scroll-mt-20 overflow-hidden">
-      <div className="max-w-7xl mx-auto px-6 md:px-8">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-8">
 
         {/* Section header */}
         <motion.div
@@ -49,7 +49,7 @@ export function ServicesGrid() {
         >
           <span className="section-label">Our Offerings</span>
           <div className="section-divider" />
-          <h2 className="font-headline text-3xl md:text-5xl text-[#111111] font-bold">
+          <h2 className="font-headline text-2xl sm:text-3xl md:text-5xl text-[#111111] font-bold">
             Best Pure Veg Catering Services in Chennai
           </h2>
           <p className="mt-4 text-[#666666] text-base md:text-lg font-light max-w-3xl mx-auto leading-relaxed">
@@ -77,7 +77,7 @@ export function ServicesGrid() {
                   style={{ background: "linear-gradient(90deg, #D4AF37, #D4AF37)" }}
                 />
 
-                <div className="p-8 relative">
+                <div className="p-5 sm:p-8 relative">
                   {/* Ghost number */}
                   <span
                     className="absolute top-4 right-5 font-headline font-black text-6xl pointer-events-none select-none"

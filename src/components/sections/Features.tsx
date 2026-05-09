@@ -60,7 +60,7 @@ export function Features() {
       className="py-20 md:py-32 scroll-mt-20 overflow-hidden"
       style={{ background: "#f8f4ee" }}
     >
-      <div className="max-w-7xl mx-auto px-6 md:px-8">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-8">
 
         {/* Section header */}
         <motion.div
@@ -71,7 +71,7 @@ export function Features() {
         >
           <span className="section-label">Our Promise</span>
           <div className="section-divider" />
-          <h2 className="font-headline text-3xl md:text-5xl text-[#111111] font-bold">
+          <h2 className="font-headline text-2xl sm:text-3xl md:text-5xl text-[#111111] font-bold">
             Why Chennai Chooses{" "}
             <br className="hidden sm:block" />
             Sri Ayyappa Catering Service
@@ -133,7 +133,7 @@ export function Features() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ delay: 0.4 }}
-          className="mt-16 rounded-2xl p-8 md:p-12 text-center text-[#111111] relative overflow-hidden"
+          className="mt-12 sm:mt-16 rounded-2xl p-6 sm:p-8 md:p-12 text-center text-[#111111] relative overflow-hidden"
           style={{ background: "linear-gradient(135deg, #ffffff 0%, #FAF9F6 100%)" }}
         >
           <span
@@ -143,7 +143,7 @@ export function Features() {
           <p className="text-[#D4AF37] text-xs font-semibold uppercase tracking-[0.2em] font-body mb-3">
             Trusted Since 2011
           </p>
-          <h3 className="font-headline text-2xl md:text-4xl font-bold mb-3">
+          <h3 className="font-headline text-xl sm:text-2xl md:text-4xl font-bold mb-3">
             Rated 4.9 ★ on Google
           </h3>
           <p className="text-[#666666] font-light max-w-xl mx-auto text-base leading-relaxed">

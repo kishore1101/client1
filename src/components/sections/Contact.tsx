@@ -46,7 +46,7 @@ export function Contact() {
       className="py-20 md:py-32 scroll-mt-20 overflow-hidden"
       style={{ background: "#f8f4ee" }}
     >
-      <div className="max-w-7xl mx-auto px-6 md:px-8">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-8">
 
         {/* Section header */}
         <motion.div
@@ -57,7 +57,7 @@ export function Contact() {
         >
           <span className="section-label">Reach Out</span>
           <div className="section-divider" />
-          <h2 className="font-headline text-3xl md:text-5xl text-[#111111] font-bold mb-4">
+          <h2 className="font-headline text-2xl sm:text-3xl md:text-5xl text-[#111111] font-bold mb-4">
             Contact Sri Ayyappa Catering Service
           </h2>
           <p className="text-[#666666] text-base md:text-lg font-light max-w-xl mx-auto leading-relaxed">
@@ -134,7 +134,7 @@ export function Contact() {
 
             {/* Capacity banner */}
             <div
-              className="flex items-center gap-3 py-4 px-5 rounded-xl border"
+              className="flex flex-col sm:flex-row items-start sm:items-center gap-2 sm:gap-3 py-4 px-5 rounded-xl border"
               style={{ background: "rgba(192,139,39,0.06)", borderColor: "rgba(192,139,39,0.2)" }}
             >
               <span className="font-headline font-bold text-[#111111]">Catering Capacity:</span>
@@ -180,14 +180,14 @@ export function Contact() {
             >
               {/* Card header */}
               <div
-                className="px-8 py-6"
+                className="px-5 sm:px-8 py-5 sm:py-6"
                 style={{ background: "linear-gradient(135deg, #ffffff 0%, #FAF9F6 100%)" }}
               >
                 <div
                   className="h-0.5 mb-5"
                   style={{ background: "linear-gradient(90deg, #D4AF37, #D4AF37)" }}
                 />
-                <h3 className="font-headline text-[#111111] text-2xl font-bold mb-1">Send Us a Message</h3>
+                <h3 className="font-headline text-[#111111] text-xl sm:text-2xl font-bold mb-1">Send Us a Message</h3>
                 <p className="text-white/55 text-sm font-light">
                   Fill in the form and we'll respond via WhatsApp instantly.
                 </p>
@@ -203,7 +203,7 @@ export function Contact() {
                   </p>
                 </div>
               ) : (
-                <form onSubmit={handleSubmit} className="p-8 space-y-5">
+                <form onSubmit={handleSubmit} className="p-5 sm:p-8 space-y-4 sm:space-y-5">
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
                       <label className="text-xs font-semibold text-[#666666] uppercase tracking-wide mb-1.5 block font-body">

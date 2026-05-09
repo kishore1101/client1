@@ -88,7 +88,7 @@ export function Reviews() {
         style={{ background: "linear-gradient(90deg, #D4AF37, #D4AF37, #D4AF37)" }}
       />
 
-      <div className="relative max-w-5xl mx-auto px-6 text-center">
+      <div className="relative max-w-5xl mx-auto px-4 sm:px-6 text-center">
 
         {/* Header */}
         <motion.div
@@ -106,7 +106,7 @@ export function Reviews() {
               borderRadius: "99px"
             }}
           />
-          <h2 className="font-headline text-3xl md:text-5xl text-[#111111] font-bold mb-5">
+          <h2 className="font-headline text-2xl sm:text-3xl md:text-5xl text-[#111111] font-bold mb-5">
             What Our Customers Say
           </h2>
           <p className="text-[#666666] text-base md:text-lg font-light italic">
@@ -124,15 +124,15 @@ export function Reviews() {
         />
 
         {/* Testimonial content */}
-        <div className="relative min-h-[220px] flex items-center justify-center mb-12">
+        <div className="relative min-h-[400px] sm:min-h-[300px] md:min-h-[220px] flex items-center justify-center mb-6 sm:mb-12">
           <AnimatePresence mode="wait">
             <motion.div
               key={currentIndex}
-              initial={{ opacity: 0, y: 30, filter: "blur(4px)" }}
-              animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
-              exit={{ opacity: 0, y: -20, filter: "blur(4px)" }}
-              transition={{ duration: 0.5, ease: "easeInOut" }}
-              className="absolute w-full px-2 md:px-12"
+              initial={{ opacity: 0, x: 20 }}
+              animate={{ opacity: 1, x: 0 }}
+              exit={{ opacity: 0, x: -20 }}
+              transition={{ duration: 0.4, ease: "easeInOut" }}
+              className="w-full px-0 sm:px-2 md:px-12 relative"
             >
               {/* Stars */}
               <div className="flex justify-center gap-1 mb-7">
@@ -141,14 +141,14 @@ export function Reviews() {
                 ))}
               </div>
 
-              <p className="font-headline text-xl md:text-3xl lg:text-4xl italic leading-relaxed mb-10 font-light text-[#333333]">
+              <p className="font-headline text-lg sm:text-xl md:text-3xl lg:text-4xl italic leading-relaxed mb-6 sm:mb-10 font-light text-[#333333]">
                 "{current.quote}"
               </p>
 
               {/* Author */}
               <div className="flex items-center justify-center gap-4">
                 <div
-                  className="w-14 h-14 rounded-full flex items-center justify-center font-bold text-lg shadow-xl font-body"
+                  className="w-10 h-10 sm:w-14 sm:h-14 rounded-full flex items-center justify-center font-bold text-sm sm:text-lg shadow-xl font-body shrink-0"
                   style={{
                     background: "linear-gradient(135deg, #D4AF37, #D4AF37)",
                     color: "#111111"
@@ -157,11 +157,11 @@ export function Reviews() {
                   {current.initials}
                 </div>
                 <div className="text-left">
-                  <div className="font-bold font-headline text-lg text-[#111111]">
+                  <div className="font-bold font-headline text-sm sm:text-lg text-[#111111] leading-tight">
                     {current.author}
                   </div>
                   <div
-                    className="text-xs font-semibold tracking-[0.2em] uppercase font-body"
+                    className="text-[9px] sm:text-xs font-semibold tracking-[0.15em] sm:tracking-[0.2em] uppercase font-body mt-0.5"
                     style={{ color: "#D4AF37" }}
                   >
                     {current.role}
@@ -173,7 +173,7 @@ export function Reviews() {
         </div>
 
         {/* Navigation */}
-        <div className="flex items-center justify-center gap-6 mt-8">
+        <div className="flex items-center justify-center gap-4 sm:gap-6 mt-4 sm:mt-8">
           <button
             onClick={handlePrev}
             className="p-3 rounded-full border border-[#111111]/20 text-[#666666] hover:text-[#111111] hover:border-[#D4AF37] hover:bg-[#D4AF37]/10 transition-all active:scale-95"
@@ -187,9 +187,9 @@ export function Reviews() {
               <button
                 key={idx}
                 onClick={() => setCurrentIndex(idx)}
-                className="h-2 rounded-full transition-all duration-300"
+                className="h-1.5 w-1.5 rounded-full transition-all duration-300 block"
                 style={{
-                  width: idx === currentIndex ? "2rem" : "0.625rem",
+                  width: idx === currentIndex ? "1rem" : "0.375rem",
                   background: idx === currentIndex ? "#D4AF37" : "rgba(17,17,17,0.15)"
                 }}
                 aria-label={`Go to slide ${idx + 1}`}
