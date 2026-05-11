@@ -12,11 +12,14 @@ import { AlternatingInfo } from "../components/sections/AlternatingInfo";
 import { BlogSection } from "../components/sections/BlogSection";
 import { FAQ } from "../components/sections/FAQ";
 
+import { VideoTestimonials } from "../components/sections/VideoTestimonials";
+
 export function Home() {
   return (
     <div className="flex flex-col">
       <Hero />
       <About />
+      <VideoTestimonials />
       <ServicesGrid />
       <VideoSection />
       <AlternatingInfo />
